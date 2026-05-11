@@ -1,5 +1,5 @@
 import mysql.connector
-class employee:
+class employeeeeee:
     def __init__(self):
         self.conn = mysql.connector.connect(
             host="localhost",
