@@ -1,5 +1,5 @@
 import mysql.connector
-class employeeeeee:
+class employeeeeee2:
     def __init__(self):
         self.conn = mysql.connector.connect(
             host="localhost",
@@ -28,7 +28,7 @@ class employeeeeee:
         self.conn.commit()
         print("data deleted successfully")
 
-    def close_connection(self):
+    def close_connection2(self):
         self.conn.close()
         print("connection closed")
 
