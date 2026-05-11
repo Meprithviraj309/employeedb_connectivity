@@ -30,7 +30,7 @@ class employeeeeee2:
 
     def close_connection2(self):
         self.conn.close()
-        print("connection closed")
+        print("connection closed completely")
 
 
 # //////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
