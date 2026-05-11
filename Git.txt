@@ -1,0 +1,110 @@
+GIT – Version Control and Collaboration Notes
+1. Introduction to Git
+What is Git?
+
+Git is an open-source version control system that helps you track changes in your code, collaborate with others, and maintain different versions of your projects.
+
+In simple words, Git lets you:
+
+Save snapshots of your project over time
+Revert back to previous versions if something breaks
+Work with teammates on the same project without overwriting each other’s work
+
+Git -> is a local tool used on your computer to track versions of your code.
+GitHub -> is an online platform where you upload those Git repositories to share and collaborate.
+Git = version control software; GitHub = cloud hosting + collaboration.
+
+Git helps you track changes, manage versions, and work safely on code without losing anything.
+GitHub lets you store repositories online, share projects, and collaborate with others easily.
+Together, they make coding organized, safe, and teamwork-friendly.
+
+Why Use Git?
+Feature	Description
+Version Control	- Tracks changes to files and maintains history.
+Collaboration	- Multiple developers can work together.
+Backup	        - Your code is safe in a remote repository (like GitHub).
+Experimentation	- You can create branches to test new ideas without affecting main code.
+
+Common Terms in Git
+Term	                            Meaning
+Repository (repo)	A folder that stores your project and its version history.
+Commit	                A saved snapshot of your project.
+Branch	                A separate line of development.
+Merge	                Combining changes from different branches.
+Remote	                A version of your repository hosted on a server (e.g., GitHub).
+Clone	                Downloading a remote repository to your computer.
+Push / Pull	        Sending (push) or receiving (pull) changes between local and remote repos.
+
+git add → Selects the files you want to save (stages the changes).
+
+git commit → Saves a snapshot of those staged changes with a message.
+
+git push → Uploads your commits from your local system to GitHub.
+
+Together, they track your work step-by-step.
+
+
+
+step 1 - install git
+check if git installed in cmd
+
+step 2 - create db project
+
+step 3 - create account on github
+email - mailidname@gmail.com (valid)
+password - *********
+username - can give any
+
+code receives on mailid
+
+Dashboard opens
+
+step 4 - create repository on GitHub
+
+in git bash or in vs code terminal,type:
+
+commands
+
+A repository is a storage space/folder where your project’s files and their complete version history are kept.
+It helps you track changes, manage versions, and collaborate with others using Git.
+
+-Initialize git repo.
+step 5 - git init
+this creates a local git repository(.git folder)
+
+Git needs to know who is creating the commits (name & email are written inside each commit).
+-Configure git
+step 6 - git config --global user.name "your name" && git config --global user.email "mailid"
+
+-Connect local repo. to GitHub
+step 7 - git remote add origin https://github.com/YourUserName/RepoName.git
+
+- stages all files for next step to commit
+step 8 - git add .
+
+- saves the staged files with a message
+step 9 - git commit -m "initial commit"
+
+- shows changes
+step 10 - git status
+
+(to check current branch -> git branch)
+
+- to check current branch
+step 11 - git branch
+
+-(optional)renames the current branch to "main"
+step 12 - git branch -M main
+
+- uploads commit to main/master branch
+step 13 - git push -u origin main
+
+- pop up generates -> sign in with browser or PAT(personal access token)[top right corner settings then developer settings then token(classic)]
+mostly choose sign in with browser, then click on Authorize, then refresh GitHub.
+
+
+
+
+ 
+
+
